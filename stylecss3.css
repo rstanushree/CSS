@@ -1,0 +1,165 @@
+        body{
+            background-color:#0E202C;
+        }
+    header{
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+            background-color:#0E202C;
+         background: linear-gradient(90deg,#BD8317, #00CACE,#0198B3,#0E202C);
+        }
+    .portfolio-link{
+        text-decoration: none;
+        color:aliceblue;
+        font-size: 30px;
+        margin-left: 100px;
+        }
+    nav a{
+            text-decoration: none;
+            font-size: 20px;
+            color: white;
+            margin-left: 20px;
+            padding: 5px;
+       }
+    .myself{        
+        height:90vh;
+        background-image: url("https://images.openai.com/static-rsc-4/Y6ksrfU7qwlr2YWmdJbKy1A_OyOeZSIMYz4AyXyLhl70-yBTvmbqHHPYaobwi5PpXwxPuC_6bJE-HcYdiQzrjc1wkuIqW_lu1HatbU6fV5FaRIz6puUBUT35bpD6B4DY5LEht56xtzIsDygVVLU2KHs52xXTq6Gmp8MOCP8H_Z-suIDRI4Zkw5XMQzbjMxMO?purpose=fullsize");
+        background-size:cover;
+        background-position:center;
+        color:white;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        }
+       .myself-content{
+          text-align: center;
+          margin-top: -200px;
+        }
+       h1{
+        padding: 10px;
+       }
+       span{
+        color: #BD8317;
+        font-size: 30px;
+       }
+       p{
+        color: white;
+        font-size: 20px;
+      }
+      .btn{
+        display:inline-block;
+        padding:12px 28px;
+      background:#38bdf8;
+      color:black;
+      text-decoration:none;
+      border-radius:30px;
+      font-weight:bold;
+      margin-top: 20px;
+      }
+    .btn:hover{
+      background:white;
+    }
+    section{
+        padding: 100px 10%;
+    }
+    .title{
+        text-align: center;
+        margin-bottom: 50px;
+        font-size: 30px;
+        color: #BD8317;
+        }
+ .about img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+  }
+   .about p{
+        border-radius: 20px;
+        display: flex;
+        padding: 20px;
+        color: white;
+        width: 800px;
+        margin-left:100px;
+        margin-top: 20px;
+        text-align: center;
+        line-height: 1.5;
+        height: 300px;
+        justify-content: center;
+      }
+    .skills-container{
+        display:grid;
+        grid-template-columns: repeat(5,1fr);
+        gap:20px;
+    }
+    .skill{
+        background: #28758A;
+        padding: 30px;
+        text-align: center;
+        border-radius: 20px;
+        width: 150px;
+        box-shadow:5px 10px 20px white;
+         color: white;
+         font-size: 20px;
+         cursor: pointer;
+    }
+    .skill:hover{
+        background: #0E202C;
+        color:white;
+    }
+    .projects-container{
+        background:#0E202C;
+      border-radius:15px;
+      display: flex;
+      padding: auto;
+    }
+     .project-content{
+      padding:20px;
+      color: crimson;
+    }
+    .project-content p{
+      color:#cbd5e1;
+      align-items: center;
+      justify-content: center;
+      text-align: left;
+      width: 500px;
+    }
+     table{
+           margin: auto;
+          font-size: 20px;
+     }
+     label{
+        color:white;
+        padding: 110px;
+     }
+     input{
+      border-radius: 20px;
+      width: 400px;
+      height: 50px;
+     }
+     textarea{
+      border-radius: 20px;
+      width: 400px;
+      height: 100px;
+     }
+    td button{
+        margin-top: 20px;
+      margin-left:150px;
+      border: none;
+      background-color: #28758A;
+      color:black;
+      border-radius: 20px;
+        padding:12px 30px;
+      cursor: pointer;
+      
+    }
+    .contact button:hover{
+      background-color: white;
+    }
+    footer{
+      text-align: center;
+      padding: 20px;
+      background-color:#0E202C;
+      color: white;
+            background-color:#0E202C;
+      background: linear-gradient(90deg,#BD8317, #00CACE,#0198B3,#0E202C);
+    }
